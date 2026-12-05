@@ -27,6 +27,19 @@ main section{border:1px solid var(--line);border-radius:0;background:#f7f6f1;pad
 @media(max-width:800px){.layout{grid-template-columns:1fr}.side{position:static}.side nav{grid-template-columns:repeat(2,1fr)}.skillgrid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:520px){.grid2{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}.hero{padding:44px 0}.hero h1{font-size:3.4rem}.skillgrid{grid-template-columns:repeat(2,1fr)}}
 
+
+/* GL PRATHAM — fixed scrolling ownership watermark */
+body::after{
+ content:"GL PRATHAM  •  DESIGNED & DEVELOPED BY GL PRATHAM  •  CIVIL ENGINEERING DEPARTMENT — MAHARAJA INSTITUTE OF TECHNOLOGY MYSORE  •  ENGINEERING  •  INNOVATION  •  RESEARCH  •  TECHNOLOGY  •  ";
+ position:fixed;left:0;right:0;bottom:0;z-index:1900;pointer-events:none;
+ display:block;overflow:hidden;white-space:nowrap;padding:9px 0;
+ background:rgba(7,19,33,.90);color:#e7c987;border-top:1px solid rgba(225,189,119,.30);
+ font:500 10px "DM Mono",monospace;letter-spacing:.13em;
+ text-indent:100%;animation:glWatermarkScroll 32s linear infinite;backdrop-filter:blur(8px)
+}
+@keyframes glWatermarkScroll{from{text-indent:100%}to{text-indent:-220%}}
+@media(prefers-reduced-motion:reduce){body::after{animation:none;text-indent:0;text-align:center}}
+body{padding-bottom:32px}
 </style></head><body>
 <header class="top"><div class="wrap toprow"><div class="brand">GL PRATHAM <span style="color:#8fc5ff">/ DIGITAL CV</span></div><div class="actions"><a class="btn" href="index.html">← Portfolio</a><button class="btn primary" onclick="window.print()">Download / Print CV ↗</button></div></div></header>
 <div class="hero"><div class="wrap"><div class="eyebrow">Innovate · Build · Sustain</div><h1>GL <span>PRATHAM.</span></h1><div class="sub">Civil Engineering Student · Innovator · AI Enthusiast</div><p class="summary">Noble Book World Record holder and Civil Engineering student at Maharaja Institute of Technology, Mysuru. Interested in applying AI, emerging technologies and sustainable construction to real-world infrastructure challenges. Actively involved in technical projects, competitions, industry programmes and social initiatives.</p><div class="contact"><span>☎ 8073 655 384</span><span>✉ titaniumpratham@gmail.com</span><span>⌖ Mysuru, Karnataka, India</span><span>in /pratham00001</span><span>github.com/GL-PRATHAM</span></div><div class="stats"><div class="stat"><b>9.1</b><span>Current CGPA</span></div><div class="stat"><b>4</b><span>World-record recognitions</span></div><div class="stat"><b>4+</b><span>Competition wins & awards</span></div><div class="stat"><b>10+</b><span>Technical & industry certifications</span></div></div></div></div>
