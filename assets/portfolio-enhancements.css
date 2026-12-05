@@ -115,7 +115,7 @@ section{padding:112px 0;scroll-margin-top:68px}.section-head{max-width:820px;mar
 
 /* GL PRATHAM — seamless, continuously looping ownership ticker (SoilSense AI style) */
 .gl-site-watermark{position:fixed;left:0;right:0;bottom:0;z-index:1900;height:34px;overflow:hidden;display:flex;align-items:center;pointer-events:none;background:rgba(7,19,33,.94);border-top:1px solid rgba(225,189,119,.38);backdrop-filter:blur(8px)}
-.gl-site-watermark-track{display:flex;flex:0 0 auto;width:max-content;white-space:nowrap;will-change:transform;animation:glWatermarkLoop 28s linear infinite}
+.gl-site-watermark-track{display:flex;flex:0 0 auto;width:max-content;white-space:nowrap;will-change:transform;animation:glWatermarkLoop 14s linear infinite}
 .gl-site-watermark-track span{flex:0 0 auto;padding-right:3.5rem;color:#e7c987;font:600 10px "DM Mono",monospace;letter-spacing:.15em;text-transform:uppercase}
 @keyframes glWatermarkLoop{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 body{padding-bottom:34px}
